@@ -26,11 +26,29 @@ async def test_studio_lists_each_generation(client, gen):
 
 
 @pytest.mark.anyio
+async def test_studio_uses_2x2_grid(client):
+    response = await client.get("/studio")
+    assert response.status_code == 200
+    assert "grid-cols-1 md:grid-cols-2 gap-6" in response.text
+
+
+@pytest.mark.anyio
 async def test_studio_has_download_actions(client):
     response = await client.get("/studio")
     assert response.status_code == 200
-    assert "Download PDF" in response.text
-    assert "Download SVG" in response.text
+    assert "> PDF" in response.text
+    assert "> SVG" in response.text
+    assert "/download/namechart_4gen_blank.pdf" in response.text
+    assert "/download/namechart_7gen_blank.svg" in response.text
+
+
+@pytest.mark.anyio
+@pytest.mark.parametrize("gen", ["4", "5", "6", "7"])
+async def test_studio_embeds_vector_thumbnails(client, gen):
+    response = await client.get("/studio")
+    assert response.status_code == 200
+    assert f'src="/static/downloads/namechart_{gen}gen_blank.svg"' in response.text
+    assert f"{gen} Gen Preview" in response.text
 
 
 @pytest.mark.anyio
