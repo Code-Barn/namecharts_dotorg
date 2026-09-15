@@ -8,6 +8,36 @@
   }
 }
 
+@layer components {
+  /* Floating HUD dock button (canvas playground) */
+  .banner-btn {
+    @apply inline-flex items-center justify-center rounded-lg border border-transparent px-2.5 py-1.5 text-xs font-semibold text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-slate-100;
+  }
+  .banner-btn.is-active {
+    @apply border-brand-teal bg-brand-teal text-white hover:bg-brand-teal-dark dark:bg-brand-teal dark:hover:bg-brand-teal-dark dark:text-white;
+  }
+
+  /* WASM status indicator tones */
+  #wasm-status {
+    @apply inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-700 dark:bg-slate-800 dark:text-amber-300;
+  }
+  #wasm-status .status-dot {
+    @apply inline-block h-1.5 w-1.5 rounded-full bg-amber-500 animate-pulse;
+  }
+  #wasm-status[data-tone="teal"] {
+    @apply bg-teal-50 text-brand-teal-dark dark:bg-slate-800 dark:text-teal-200;
+  }
+  #wasm-status[data-tone="teal"] .status-dot {
+    @apply bg-brand-teal;
+  }
+  #wasm-status[data-tone="red"] {
+    @apply bg-red-100 text-red-700 dark:bg-slate-800 dark:text-red-300;
+  }
+  #wasm-status[data-tone="red"] .status-dot {
+    @apply bg-red-500;
+  }
+}
+
 /* Print optimization invariants */
 @media print {
   body {

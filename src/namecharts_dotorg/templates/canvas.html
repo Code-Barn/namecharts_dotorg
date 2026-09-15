@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Interactive Canvas · namecharts.org{% endblock %}
+
+{% block content_class %}w-full flex-1 px-4 py-4 sm:px-6{% endblock %}
+
+{% block content %}
+<div class="relative h-[calc(100vh-8rem)] overflow-hidden rounded-xl border border-canvas-border bg-canvas-paper shadow-sm dark:border-slate-700 dark:bg-slate-900">
+  <!-- SVG viewport (viewBox-driven pan & zoom) -->
+  <div id="chart-viewport"
+       class="absolute inset-0 select-none touch-none"
+       role="img"
+       aria-label="Interactive lineage chart canvas"></div>
+
+  <!-- Floating glass HUD dock -->
+  <div class="absolute inset-x-0 bottom-4 flex justify-center px-4 no-print">
+    <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-2xl border border-canvas-border bg-white/80 px-4 py-3 shadow-lg backdrop-blur dark:border-slate-700 dark:bg-slate-900/80">
+      <!-- Motif switcher -->
+      <div class="flex items-center gap-1">
+        <button type="button" data-motif="SquareCanonical" class="is-active banner-btn">
+          🔲 Square
+        </button>
+        <button type="button" data-motif="CircularSunbeam" class="banner-btn">
+          ◯ Circle
+        </button>
+      </div>
+
+      <span class="h-5 w-px bg-canvas-border dark:bg-slate-700"></span>
+
+      <!-- Depth selector -->
+      <div class="flex items-center gap-1">
+        {% for d in [4, 5, 6, 7] %}
+        <button type="button" data-depth="{{ d }}" class="banner-btn{% if d == 5 %} is-active{% endif %}">
+          {{ d }} Gen
+        </button>
+        {% endfor %}
+      </div>
+
+      <span class="h-5 w-px bg-canvas-border dark:bg-slate-700"></span>
+
+      <!-- Viewport controls -->
+      <div class="flex items-center gap-1">
+        <button type="button" id="zoom-in" class="banner-btn" title="Zoom in">+</button>
+        <button type="button" id="zoom-out" class="banner-btn" title="Zoom out">−</button>
+        <button type="button" id="zoom-center" class="banner-btn" title="Center view">⊙ Center</button>
+        <button type="button" id="zoom-reset" class="banner-btn" title="Reset view">⟲ Reset</button>
+      </div>
+
+      <span class="h-5 w-px bg-canvas-border dark:bg-slate-700"></span>
+
+      <!-- Status indicator -->
+      <span id="wasm-status" data-tone="amber">
+        <span class="status-dot"></span>
+        WASM: Loading…
+      </span>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/static/js/wasm_viewport.js"></script>
+{% endblock %}

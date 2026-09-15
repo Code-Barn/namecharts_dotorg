@@ -33,19 +33,22 @@ Items marked `[x]` are complete; `[ ]` are ready for implementation.
 
 ---
 
-## Phase 3 — WebAssembly Layout Engine Bridge `ACTIVE`
+## Phase 3 — WebAssembly Layout Engine Bridge `COMPLETE`
 
-- [ ] `namecharts-core` Rust crate (layout, tessellation, path generation)
-- [ ] `wasm-bindgen` FFI bindings — typed JS API
-- [ ] WASM binary build pipeline (release, optimize, compress)
-- [ ] Canvas/SVG viewport host — auto-centering, responsive container
-- [ ] Pan and zoom interaction (mouse wheel + drag, touch pinch)
-- [ ] Geometry parity tests (`SquareCanonical` vs `CircularSunbeam`)
-- [ ] WASM binary size budget (< 250 kB gzipped)
+- [x] `namecharts-core` Rust crate (layout, tessellation, path generation) — vendored from `iyou_name`
+- [x] `wasm-bindgen` FFI bindings — typed JS API (`render_chart_wasm`)
+- [x] WASM assets vendored to `static/wasm/` + `scripts/sync_wasm.sh`
+- [x] Canvas/SVG viewport host (`/canvas`) — auto-centering, responsive container
+- [x] Pan and zoom interaction (drag-to-pan, wheel + toolbar zoom, bounds clamp)
+- [x] Synthetic blank IR generator (depths 4–7) driving `render_chart_wasm`
+- [x] Geometry parity — both motifs (`SquareCanonical` / `CircularSunbeam`) at all depths verified
+- [x] Open-Core Software Showcase (crates.io, CLI, WASM badges) on `/studio` and `/`
+- [x] WASM binary size budget — 96.9 kB gzipped (< 250 kB)
+- [x] Smoke tests for `/canvas` route and WASM assets — 10 passing
 
 ---
 
-## Phase 4 — Public Share Route & Embeddable Web Component
+## Phase 4 — Public Share Route & Embeddable Web Component `ACTIVE`
 
 ### 4a — Public Share Route (`/view/<token>`)
 

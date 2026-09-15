@@ -20,6 +20,10 @@ async def studio(request):
     return templates.TemplateResponse(request, "studio.html")
 
 
+async def canvas(request):
+    return templates.TemplateResponse(request, "canvas.html")
+
+
 async def health(request):
     return JSONResponse({"status": "ok", "app": "namecharts.org"})
 
@@ -44,6 +48,7 @@ async def download(request):
 routes = [
     Route("/", index),
     Route("/studio", studio),
+    Route("/canvas", canvas),
     Route("/download/{filename}", download),
     Route("/health", health),
     Mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static"),
