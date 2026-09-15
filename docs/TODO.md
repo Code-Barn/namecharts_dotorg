@@ -1,0 +1,76 @@
+# TODO
+
+Synchronized task checklist mirroring [ROADMAP.md](ROADMAP.md).
+Items marked `[x]` are complete; `[ ]` are ready for implementation.
+
+---
+
+## Phase 1 — Foundation & Static Pipeline Baseline `ACTIVE`
+
+- [x] uv project scaffold (`pyproject.toml`, `.python-version`)
+- [x] Python package created (`src/namecharts_dotorg/__init__.py`)
+- [x] README.md authored with boundary invariants and quickstart
+- [x] Architecture documentation (`docs/ARCHITECTURE.md`)
+- [x] Roadmap documentation (`docs/ROADMAP.md`)
+- [ ] Static asset pipeline (build, optimize, serve)
+- [ ] Tailwind CSS configuration (purge, variants, dark mode hooks)
+- [ ] Document-white design token system (color, type, spacing, elevation)
+- [ ] Base HTML shell and viewport meta for print-optimized rendering
+- [ ] CI lint/format gate (`ruff`, `black`, `mypy`)
+
+---
+
+## Phase 2 — Blank Fillable Chart Vector Studio
+
+- [ ] Vector layout engine prototype (Rust or Python-native path builder)
+- [ ] `SquareCanonical` motif — mitered rectilinear cell tessellation (4–7 gen)
+- [ ] `CircularSunbeam` motif — concentric polar annular wedge tessellation (4–7 gen)
+- [ ] Blank fillable PDF export (vector paths only)
+- [ ] Blank fillable SVG export (inline styles, accessible text)
+- [ ] Media size presets: US Letter, Tabloid, Poster
+- [ ] Margin annotation ruled lines for pen-and-ink notes
+- [ ] Download endpoint / client-side generation trigger
+
+---
+
+## Phase 3 — WebAssembly Layout Engine Bridge
+
+- [ ] `namecharts-core` Rust crate (layout, tessellation, path generation)
+- [ ] `wasm-bindgen` FFI bindings — typed JS API
+- [ ] WASM binary build pipeline (release, optimize, compress)
+- [ ] Canvas/SVG viewport host — auto-centering, responsive container
+- [ ] Pan and zoom interaction (mouse wheel + drag, touch pinch)
+- [ ] Geometry parity tests (`SquareCanonical` vs `CircularSunbeam`)
+- [ ] WASM binary size budget (< 250 kB gzipped)
+
+---
+
+## Phase 4 — Public Share Route & Embeddable Web Component
+
+### 4a — Public Share Route (`/view/<token>`)
+
+- [ ] `/view/<share_token>` route — IR fetch, schema validation, sanitization
+- [ ] Living-individual redaction pipeline (`living_projection: true` → wireframe)
+- [ ] OG/Meta tag injection for social link previews
+- [ ] `404` generic error page for missing/invalid tokens
+- [ ] Read-only enforcement — no mutation endpoints
+
+### 4b — `<namecharts-embed>` Web Component
+
+- [ ] `<namecharts-embed>` custom element (Shadow DOM encapsulation)
+- [ ] Attribute API: `src`, `motif`, `depth`
+- [ ] Responsive auto-fit container sizing
+- [ ] `PostMessage` clickmap traversal protocol (`namecharts:cell:select`)
+- [ ] CSP enforcement (`frame-src`, `connect-src` → `namecharts.org`)
+- [ ] Self-loading WASM binary (fetched once, cached per session)
+
+---
+
+## Phase 5 — Namesake Commons Ingress & Custom Domain Routing
+
+- [ ] Custom domain routing table (domain → `share_token`)
+- [ ] CNAME / DNS configuration guide for diaspora operators
+- [ ] Branded page rendering (custom domain in address bar)
+- [ ] Footer attribution: "Presented by {domain} · Powered by namecharts.org"
+- [ ] First deployment: **AmericanCallaghans.org** CNAME ingress
+- [ ] Domain verification / provisioning automation (optional)
