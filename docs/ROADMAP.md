@@ -15,11 +15,12 @@ the document-white design token system that all subsequent phases build on.
 | --- | --- |
 | `uv` project configuration (`pyproject.toml`, `.python-version`) | Done |
 | Python package scaffold (`src/namecharts_dotorg/`) | Done |
-| Static asset pipeline (build, optimize, serve) | Pending |
-| Tailwind CSS configuration (purge, variants, dark mode hooks) | Pending |
-| Document-white design token system (color, type, spacing, elevation) | Pending |
-| Base HTML shell and viewport meta for print-optimized rendering | Pending |
-| CI lint/format gate (`ruff`, `black`, `mypy`) | Pending |
+| Runtime deps (`starlette`, `uvicorn`, `jinja2`, `httpx`) + dev tooling (`ruff`, `mypy`, `pytest`) | Done |
+| Static asset pipeline (build, optimize, serve) | Done |
+| Tailwind CSS configuration (purge, variants, dark mode hooks) | Done |
+| Document-white design token system (color, type, spacing, elevation) | Done |
+| Base HTML shell and viewport meta for print-optimized rendering | Done |
+| CI lint/format gate (`ruff`, `black`, `mypy`) | Done |
 
 **Exit criteria:** `uv run` serves a blank white page with correct viewport
 meta, Tailwind utility classes active, and design tokens loaded.

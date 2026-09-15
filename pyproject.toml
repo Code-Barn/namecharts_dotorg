@@ -1,17 +1,36 @@
 [project]
 name = "namecharts-dotorg"
 version = "0.1.0"
-description = "Add your description here"
+description = "Stateless public document studio and embeddable chart viewer for Namecharts"
 readme = "README.md"
 authors = [
     { name = "dcbyers13", email = "dcbyers13@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "starlette>=0.38.0",
+    "uvicorn[standard]>=0.30.0",
+    "jinja2>=3.1.4",
+    "httpx>=0.27.0",
+]
 
 [project.scripts]
-namecharts-dotorg = "namecharts_dotorg:main"
+namecharts-dotorg = "namecharts_dotorg.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.12.11,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.5.0",
+    "mypy>=1.10.0",
+    "pytest>=8.2.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

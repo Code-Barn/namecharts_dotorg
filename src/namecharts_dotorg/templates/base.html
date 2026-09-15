@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="generator" content="namecharts.org">
+  <title>{% block title %}namecharts.org{% endblock %}</title>
+  <link rel="stylesheet" href="/static/css/output.css">
+</head>
+<body class="bg-canvas-base dark:bg-slate-900 text-slate-800 dark:text-slate-100">
+  <header class="border-b border-canvas-border bg-canvas-paper dark:bg-slate-900 no-print">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="/" class="flex items-center gap-2 font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+        <span class="inline-block h-4 w-4 rounded-sm bg-brand-teal"></span>
+        namecharts.org
+      </a>
+      <div class="flex items-center gap-4">
+        <span class="hidden rounded-full border border-brand-teal-light bg-brand-teal-light/40 px-3 py-0.5 text-xs font-medium text-brand-teal-dark dark:border-slate-700 dark:bg-slate-800 dark:text-teal-200 sm:inline-block">
+          Document Studio
+        </span>
+        <nav class="flex items-center gap-4 text-sm text-slate-600 dark:text-slate-300">
+          <a href="/studio" class="hover:text-brand-teal">Printable Charts</a>
+          <a href="/embed" class="hover:text-brand-teal">Web Embeds</a>
+          <a href="https://github.com/dcbyers13/namecharts_dotorg" class="hover:text-brand-teal">GitHub / Specs</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="border-t border-canvas-border bg-canvas-paper px-4 py-6 text-center text-xs text-slate-500 dark:bg-slate-900 dark:text-slate-400 no-print">
+    <p>namecharts.org is free software released under the AGPL-3.0 license.</p>
+    <p>Lineage data is produced and edited by the companion client
+      <a href="https://github.com/dcbyers13/iyou_name" class="underline hover:text-brand-teal">iyou_name</a>.</p>
+  </footer>
+</body>
+</html>

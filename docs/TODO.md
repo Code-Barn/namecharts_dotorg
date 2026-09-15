@@ -5,22 +5,23 @@ Items marked `[x]` are complete; `[ ]` are ready for implementation.
 
 ---
 
-## Phase 1 — Foundation & Static Pipeline Baseline `ACTIVE`
+## Phase 1 — Foundation & Static Pipeline Baseline `COMPLETE`
 
 - [x] uv project scaffold (`pyproject.toml`, `.python-version`)
 - [x] Python package created (`src/namecharts_dotorg/__init__.py`)
+- [x] Runtime deps (`starlette`, `uvicorn`, `jinja2`, `httpx`) + dev tooling (`ruff`, `mypy`, `pytest`)
 - [x] README.md authored with boundary invariants and quickstart
 - [x] Architecture documentation (`docs/ARCHITECTURE.md`)
 - [x] Roadmap documentation (`docs/ROADMAP.md`)
-- [ ] Static asset pipeline (build, optimize, serve)
-- [ ] Tailwind CSS configuration (purge, variants, dark mode hooks)
-- [ ] Document-white design token system (color, type, spacing, elevation)
-- [ ] Base HTML shell and viewport meta for print-optimized rendering
-- [ ] CI lint/format gate (`ruff`, `black`, `mypy`)
+- [x] Static asset pipeline build script (`scripts/build_css.sh`, Tailwind CLI)
+- [x] Tailwind CSS configuration (purge/content, variants, dark mode hooks)
+- [x] Document-white design token system (brand teal, canvas base/paper/border, font families)
+- [x] Base HTML shell (`base.html`) + landing page (`index.html`) with print-optimized viewport meta
+- [x] CI lint/format gate (`ruff` check/format, `mypy`) — passing
 
 ---
 
-## Phase 2 — Blank Fillable Chart Vector Studio
+## Phase 2 — Blank Fillable Chart Vector Studio `ACTIVE`
 
 - [ ] Vector layout engine prototype (Rust or Python-native path builder)
 - [ ] `SquareCanonical` motif — mitered rectilinear cell tessellation (4–7 gen)
