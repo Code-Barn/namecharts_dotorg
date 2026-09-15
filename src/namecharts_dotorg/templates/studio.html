@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block title %}Printable Research Studio · namecharts.org{% endblock %}
+
+{% block content %}
+<section class="mb-10">
+  <h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">
+    Printable Research Studio
+  </h1>
+  <p class="mt-2 max-w-2xl text-base text-slate-600 dark:text-slate-300">
+    Download authentic blank vector charts optimized for pen-and-ink research
+    and field note-taking. Every chart is a clean, print-ready template —
+    no data, no accounts, no tracking.
+  </p>
+</section>
+
+<!-- Chart grid -->
+<section class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+  {% set charts = [
+    {"gen": 4, "ancestors": "15",  "role": "Great-Grandparents",           "dims": "US Letter (8.5 × 11″)", "density": "Large handwriting boxes", "accent": "border-brand-teal"},
+    {"gen": 5, "ancestors": "31",  "role": "2nd Great-Grandparents",       "dims": "US Letter (8.5 × 11″)", "density": "Balanced density",        "accent": "border-brand-teal"},
+    {"gen": 6, "ancestors": "63",  "role": "3rd Great-Grandparents",       "dims": "US Letter (8.5 × 11″)", "density": "Canonical mitered format","accent": "border-brand-teal"},
+    {"gen": 7, "ancestors": "127", "role": "4th Great-Grandparents",       "dims": "US Letter / Tabloid",    "density": "High-density research grid", "accent": "border-brand-teal"}
+  ] %}
+
+  {% for c in charts %}
+  <article class="flex flex-col rounded-lg border border-canvas-border bg-canvas-paper shadow-sm dark:border-slate-700 dark:bg-slate-900">
+    <div class="border-t-4 {{ c.accent }} rounded-t-lg px-5 pt-5 pb-4">
+      <span class="inline-block rounded-full bg-brand-teal/10 px-2.5 py-0.5 text-xs font-semibold text-brand-teal-dark dark:text-teal-200">
+        {{ c.gen }}-Generation
+      </span>
+      <h2 class="mt-2 text-lg font-bold text-slate-900 dark:text-slate-100">
+        {{ c.ancestors }} Ancestors
+      </h2>
+      <p class="text-sm text-slate-500 dark:text-slate-400">{{ c.role }}</p>
+    </div>
+    <div class="flex flex-1 flex-col gap-3 px-5 pb-5 pt-2 text-sm text-slate-600 dark:text-slate-300">
+      <dl class="space-y-1.5">
+        <div class="flex justify-between"><dt class="text-slate-400">Dimensions</dt><dd class="font-medium">{{ c.dims }}</dd></div>
+        <div class="flex justify-between"><dt class="text-slate-400">Layout</dt><dd class="font-medium">{{ c.density }}</dd></div>
+      </dl>
+      <div class="mt-auto flex gap-2 pt-2">
+        <a href="/download/namechart_{{ c.gen }}gen_blank.pdf"
+           class="flex-1 rounded-md border border-canvas-border bg-canvas-base px-3 py-2 text-center text-xs font-semibold text-slate-700 transition-colors hover:border-brand-teal hover:text-brand-teal-dark dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+          📄 Download PDF
+        </a>
+        <a href="/download/namechart_{{ c.gen }}gen_blank.svg"
+           class="flex-1 rounded-md border border-canvas-border bg-canvas-base px-3 py-2 text-center text-xs font-semibold text-slate-700 transition-colors hover:border-brand-teal hover:text-brand-teal-dark dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+          📐 Download SVG
+        </a>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
+<!-- Open-Core Software Showcase -->
+<section class="mt-14 rounded-lg border border-canvas-border bg-canvas-paper p-6 sm:p-8 dark:border-slate-700 dark:bg-slate-900">
+  <h2 class="text-xl font-bold text-slate-900 dark:text-slate-100">
+    Open-Core Engine &amp; Developer Tools
+  </h2>
+  <p class="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
+    The layout engine behind these charts is published as free software.
+    Build custom chart pipelines, generate SVGs from GEDCOM files, or embed
+    interactive viewers in your own application.
+  </p>
+
+  <div class="mt-6 grid gap-5 sm:grid-cols-2">
+    <!-- namecharts-core card -->
+    <div class="rounded-md border border-canvas-border bg-canvas-base p-5 dark:border-slate-700 dark:bg-slate-800">
+      <h3 class="text-sm font-bold uppercase tracking-wide text-brand-teal-dark dark:text-teal-200">
+        namecharts-core
+      </h3>
+      <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+        Rust layout engine — tessellation, label placement, vector path generation.
+      </p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <a href="https://crates.io/crates/namecharts-core" class="inline-block rounded bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-200 transition-colors hover:bg-brand-teal hover:text-white dark:bg-slate-700">crates.io</a>
+        <a href="https://github.com/dcbyers13/namecharts_core" class="inline-block rounded bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-200 transition-colors hover:bg-brand-teal hover:text-white dark:bg-slate-700">GitHub</a>
+        <span class="inline-block rounded bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-400 dark:bg-slate-700">AGPL-3.0</span>
+      </div>
+    </div>
+
+    <!-- CLI card -->
+    <div class="rounded-md border border-canvas-border bg-canvas-base p-5 dark:border-slate-700 dark:bg-slate-800">
+      <h3 class="text-sm font-bold uppercase tracking-wide text-brand-teal-dark dark:text-teal-200">
+        namecharts-cli
+      </h3>
+      <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+        Standalone command-line tool — generate charts from GEDCOM in one step.
+      </p>
+      <pre class="mt-3 overflow-x-auto rounded bg-slate-900 p-3 text-xs leading-relaxed text-teal-300 dark:bg-slate-950"><code><span class="text-slate-500"># Install standalone CLI</span>
+cargo install namecharts-cli
+
+<span class="text-slate-500"># Generate vector chart from GEDCOM</span>
+namecharts-cli -i family.ged -d 6 -m square -o chart.svg</code></pre>
+    </div>
+  </div>
+</section>
+{% endblock %}

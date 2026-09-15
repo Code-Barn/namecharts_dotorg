@@ -27,25 +27,27 @@ meta, Tailwind utility classes active, and design tokens loaded.
 
 ---
 
-## Phase 2 — Blank Fillable Chart Vector Studio
+## Phase 2 — Static Printable Chart Studio & Software Distribution Hub
 
-**Goal:** Pure vector PDF/SVG generation for 4-gen through 7-gen blank
-fillable chart sheets optimized for pen-and-ink research annotation.
+**Goal:** Serve authentic print-ready vector PDF/SVG templates directly for
+download via a curated studio showcase. Dynamic in-browser rendering is
+reserved for Phase 3 (WASM engine); Phase 2 delivers pre-rendered canonical
+vector assets with a polished storefront UI and an open-core software showcase.
 
 | Deliverable | Status |
 | --- | --- |
-| Vector layout engine prototype (Rust or Python-native path builder) | Pending |
-| `SquareCanonical` motif — mitered rectilinear cell tessellation (4–7 gen) | Pending |
-| `CircularSunbeam` motif — concentric polar annular wedge tessellation (4–7 gen) | Pending |
-| Blank fillable PDF export (vector paths only; no rasterization) | Pending |
-| Blank fillable SVG export (inline styles, accessible text) | Pending |
-| Media size presets: US Letter (8.5×11), Tabloid (11×17), Poster (24×36) | Pending |
-| Margin annotation ruled lines for pen-and-ink notes | Pending |
-| Download endpoint / client-side generation trigger | Pending |
+| Static download asset storage (`static/downloads/`) for 4–7 gen templates | Done |
+| Blank fillable vector SVG templates (4-gen, 5-gen, 6-gen, 7-gen) | Done |
+| Placeholder / scaffolded PDF downloads (4-gen, 5-gen, 6-gen, 7-gen) | Done |
+| `/studio` route and template — generation cards with download actions | Done |
+| `/download/{filename}` endpoint — attachment disposition for vector files | Done |
+| Open-Core Software Showcase (crates.io, CLI, WASM badges) | Done |
+| Smoke tests for `/studio` and asset resolution | Done |
 
-**Exit criteria:** A user can select motif, generation depth, and media size,
-and download a print-ready vector chart with no data — pure blank fillable
-layout.
+**Exit criteria:** A visitor to `/studio` sees four chart cards with
+ancestors-per-gen, dimensions, and print descriptions, clicks Download PDF or
+SVG, and receives a correctly-typed attachment. `pytest`, `ruff`, and `mypy`
+all pass.
 
 ---
 

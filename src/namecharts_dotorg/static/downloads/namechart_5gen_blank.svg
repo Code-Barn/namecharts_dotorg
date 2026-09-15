@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1950 1950" width="1950" height="1950">
+<rect width="1950" height="1950" fill="#FFFFFF"/>
+<text x="975.0" y="54" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="700" fill="#334155">5-Generation Blank Research Chart</text>
+<text x="975.0" y="82" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" fill="#94A3B8">31 ancestors · 2nd Great-Grandparents</text>
+<text x="227.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">Gen 1</text>
+<rect x="46.0" y="100.0" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="100.0" x2="408.0" y2="100.0" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="126.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="132.0" x2="398.0" y2="132.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="151.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="156.0" x2="398.0" y2="156.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="177.0" x2="398.0" y2="177.0" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="212.3125" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="212.3125" x2="408.0" y2="212.3125" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="238.3125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="244.3125" x2="398.0" y2="244.3125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="263.3125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="268.3125" x2="398.0" y2="268.3125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="284.3125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="289.3125" x2="398.0" y2="289.3125" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="324.625" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="324.625" x2="408.0" y2="324.625" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="350.625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="356.625" x2="398.0" y2="356.625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="375.625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="380.625" x2="398.0" y2="380.625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="396.625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="401.625" x2="398.0" y2="401.625" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="436.9375" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="436.9375" x2="408.0" y2="436.9375" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="462.9375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="468.9375" x2="398.0" y2="468.9375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="487.9375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="492.9375" x2="398.0" y2="492.9375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="508.9375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="513.9375" x2="398.0" y2="513.9375" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="549.25" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="549.25" x2="408.0" y2="549.25" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="575.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="581.25" x2="398.0" y2="581.25" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="600.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="605.25" x2="398.0" y2="605.25" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="621.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="626.25" x2="398.0" y2="626.25" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="661.5625" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="661.5625" x2="408.0" y2="661.5625" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="687.5625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="693.5625" x2="398.0" y2="693.5625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="712.5625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="717.5625" x2="398.0" y2="717.5625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="733.5625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="738.5625" x2="398.0" y2="738.5625" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="773.875" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="773.875" x2="408.0" y2="773.875" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="799.875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="805.875" x2="398.0" y2="805.875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="824.875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="829.875" x2="398.0" y2="829.875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="845.875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="850.875" x2="398.0" y2="850.875" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="886.1875" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="886.1875" x2="408.0" y2="886.1875" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="912.1875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="918.1875" x2="398.0" y2="918.1875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="937.1875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="942.1875" x2="398.0" y2="942.1875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="958.1875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="963.1875" x2="398.0" y2="963.1875" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="998.5" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="998.5" x2="408.0" y2="998.5" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1024.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1030.5" x2="398.0" y2="1030.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1049.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1054.5" x2="398.0" y2="1054.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1070.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1075.5" x2="398.0" y2="1075.5" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="1110.8125" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="1110.8125" x2="408.0" y2="1110.8125" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1136.8125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1142.8125" x2="398.0" y2="1142.8125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1161.8125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1166.8125" x2="398.0" y2="1166.8125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1182.8125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1187.8125" x2="398.0" y2="1187.8125" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="1223.125" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="1223.125" x2="408.0" y2="1223.125" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1249.125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1255.125" x2="398.0" y2="1255.125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1274.125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1279.125" x2="398.0" y2="1279.125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1295.125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1300.125" x2="398.0" y2="1300.125" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="1335.4375" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="1335.4375" x2="408.0" y2="1335.4375" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1361.4375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1367.4375" x2="398.0" y2="1367.4375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1386.4375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1391.4375" x2="398.0" y2="1391.4375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1407.4375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1412.4375" x2="398.0" y2="1412.4375" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="1447.75" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="1447.75" x2="408.0" y2="1447.75" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1473.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1479.75" x2="398.0" y2="1479.75" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1498.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1503.75" x2="398.0" y2="1503.75" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1519.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1524.75" x2="398.0" y2="1524.75" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="1560.0625" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="1560.0625" x2="408.0" y2="1560.0625" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1586.0625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1592.0625" x2="398.0" y2="1592.0625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1611.0625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1616.0625" x2="398.0" y2="1616.0625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1632.0625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1637.0625" x2="398.0" y2="1637.0625" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="1672.375" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="1672.375" x2="408.0" y2="1672.375" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1698.375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1704.375" x2="398.0" y2="1704.375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1723.375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1728.375" x2="398.0" y2="1728.375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1744.375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1749.375" x2="398.0" y2="1749.375" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="46.0" y="1784.6875" width="362.0" height="100.3125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="46.0" y1="1784.6875" x2="408.0" y2="1784.6875" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="1810.6875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="56.0" y1="1816.6875" x2="398.0" y2="1816.6875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1835.6875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="56.0" y1="1840.6875" x2="398.0" y2="1840.6875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="56.0" y="1856.6875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="56.0" y1="1861.6875" x2="398.0" y2="1861.6875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="601.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">Gen 2</text>
+<rect x="420.0" y="100.0" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="100.0" x2="782.0" y2="100.0" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="126.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="132.0" x2="772.0" y2="132.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="151.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="156.0" x2="772.0" y2="156.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="177.0" x2="772.0" y2="177.0" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="420.0" y="324.625" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="324.625" x2="782.0" y2="324.625" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="350.625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="356.625" x2="772.0" y2="356.625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="375.625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="380.625" x2="772.0" y2="380.625" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="396.625" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="401.625" x2="772.0" y2="401.625" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="420.0" y="549.25" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="549.25" x2="782.0" y2="549.25" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="575.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="581.25" x2="772.0" y2="581.25" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="600.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="605.25" x2="772.0" y2="605.25" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="621.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="626.25" x2="772.0" y2="626.25" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="420.0" y="773.875" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="773.875" x2="782.0" y2="773.875" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="799.875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="805.875" x2="772.0" y2="805.875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="824.875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="829.875" x2="772.0" y2="829.875" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="845.875" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="850.875" x2="772.0" y2="850.875" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="420.0" y="998.5" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="998.5" x2="782.0" y2="998.5" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="1024.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="1030.5" x2="772.0" y2="1030.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1049.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="1054.5" x2="772.0" y2="1054.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1070.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="1075.5" x2="772.0" y2="1075.5" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="420.0" y="1223.125" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="1223.125" x2="782.0" y2="1223.125" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="1249.125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="1255.125" x2="772.0" y2="1255.125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1274.125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="1279.125" x2="772.0" y2="1279.125" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1295.125" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="1300.125" x2="772.0" y2="1300.125" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="420.0" y="1447.75" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="1447.75" x2="782.0" y2="1447.75" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="1473.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="1479.75" x2="772.0" y2="1479.75" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1498.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="1503.75" x2="772.0" y2="1503.75" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1519.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="1524.75" x2="772.0" y2="1524.75" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="420.0" y="1672.375" width="362.0" height="212.625" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="420.0" y1="1672.375" x2="782.0" y2="1672.375" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="430.0" y="1698.375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="430.0" y1="1704.375" x2="772.0" y2="1704.375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1723.375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="430.0" y1="1728.375" x2="772.0" y2="1728.375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="430.0" y="1744.375" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="430.0" y1="1749.375" x2="772.0" y2="1749.375" stroke="#E2E8F0" stroke-width="1"/>
+<text x="975.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">Gen 3</text>
+<rect x="794.0" y="100.0" width="362.0" height="437.25" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="794.0" y1="100.0" x2="1156.0" y2="100.0" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="804.0" y="126.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="804.0" y1="132.0" x2="1146.0" y2="132.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="151.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="804.0" y1="156.0" x2="1146.0" y2="156.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="804.0" y1="177.0" x2="1146.0" y2="177.0" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="794.0" y="549.25" width="362.0" height="437.25" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="794.0" y1="549.25" x2="1156.0" y2="549.25" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="804.0" y="575.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="804.0" y1="581.25" x2="1146.0" y2="581.25" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="600.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="804.0" y1="605.25" x2="1146.0" y2="605.25" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="621.25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="804.0" y1="626.25" x2="1146.0" y2="626.25" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="794.0" y="998.5" width="362.0" height="437.25" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="794.0" y1="998.5" x2="1156.0" y2="998.5" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="804.0" y="1024.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="804.0" y1="1030.5" x2="1146.0" y2="1030.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="1049.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="804.0" y1="1054.5" x2="1146.0" y2="1054.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="1070.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="804.0" y1="1075.5" x2="1146.0" y2="1075.5" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="794.0" y="1447.75" width="362.0" height="437.25" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="794.0" y1="1447.75" x2="1156.0" y2="1447.75" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="804.0" y="1473.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="804.0" y1="1479.75" x2="1146.0" y2="1479.75" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="1498.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="804.0" y1="1503.75" x2="1146.0" y2="1503.75" stroke="#E2E8F0" stroke-width="1"/>
+<text x="804.0" y="1519.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="804.0" y1="1524.75" x2="1146.0" y2="1524.75" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1349.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">Gen 4</text>
+<rect x="1168.0" y="100.0" width="362.0" height="886.5" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="1168.0" y1="100.0" x2="1530.0" y2="100.0" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="1178.0" y="126.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="1178.0" y1="132.0" x2="1520.0" y2="132.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1178.0" y="151.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="1178.0" y1="156.0" x2="1520.0" y2="156.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1178.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="1178.0" y1="177.0" x2="1520.0" y2="177.0" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="1168.0" y="998.5" width="362.0" height="886.5" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="1168.0" y1="998.5" x2="1530.0" y2="998.5" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="1178.0" y="1024.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="1178.0" y1="1030.5" x2="1520.0" y2="1030.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1178.0" y="1049.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="1178.0" y1="1054.5" x2="1520.0" y2="1054.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1178.0" y="1070.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="1178.0" y1="1075.5" x2="1520.0" y2="1075.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1723.0" y="90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">Gen 5</text>
+<rect x="1542.0" y="100.0" width="362.0" height="1785.0" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<line x1="1542.0" y1="100.0" x2="1904.0" y2="100.0" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+<text x="1552.0" y="126.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#334155" font-weight="500">Name</text>
+<line x1="1552.0" y1="132.0" x2="1894.0" y2="132.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1552.0" y="151.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">b. __ / __ / ____</text>
+<line x1="1552.0" y1="156.0" x2="1894.0" y2="156.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1552.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94A3B8">d. __ / __ / ____</text>
+<line x1="1552.0" y1="177.0" x2="1894.0" y2="177.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="975.0" y="1924" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#94A3B8">namecharts.org · Printable Blank Research Chart · For personal genealogical research</text>
+</svg>

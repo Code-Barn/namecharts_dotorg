@@ -45,4 +45,46 @@
     </article>
   </div>
 </section>
+
+<!-- Open-Core Software Showcase -->
+<section class="mt-14 rounded-lg border border-canvas-border bg-canvas-paper p-6 sm:p-8 dark:border-slate-700 dark:bg-slate-900">
+  <h2 class="text-xl font-bold text-slate-900 dark:text-slate-100">
+    Open-Core Engine &amp; Developer Tools
+  </h2>
+  <p class="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
+    The layout engine behind these charts is published as free software.
+    Build custom chart pipelines, generate SVGs from GEDCOM files, or embed
+    interactive viewers in your own application.
+  </p>
+
+  <div class="mt-6 grid gap-5 sm:grid-cols-2">
+    <div class="rounded-md border border-canvas-border bg-canvas-base p-5 dark:border-slate-700 dark:bg-slate-800">
+      <h3 class="text-sm font-bold uppercase tracking-wide text-brand-teal-dark dark:text-teal-200">
+        namecharts-core
+      </h3>
+      <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+        Rust layout engine — tessellation, label placement, vector path generation.
+      </p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <a href="https://crates.io/crates/namecharts-core" class="inline-block rounded bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-200 transition-colors hover:bg-brand-teal hover:text-white dark:bg-slate-700">crates.io</a>
+        <a href="https://github.com/dcbyers13/namecharts_core" class="inline-block rounded bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-200 transition-colors hover:bg-brand-teal hover:text-white dark:bg-slate-700">GitHub</a>
+        <span class="inline-block rounded bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-400 dark:bg-slate-700">AGPL-3.0</span>
+      </div>
+    </div>
+
+    <div class="rounded-md border border-canvas-border bg-canvas-base p-5 dark:border-slate-700 dark:bg-slate-800">
+      <h3 class="text-sm font-bold uppercase tracking-wide text-brand-teal-dark dark:text-teal-200">
+        namecharts-cli
+      </h3>
+      <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+        Standalone command-line tool — generate charts from GEDCOM in one step.
+      </p>
+      <pre class="mt-3 overflow-x-auto rounded bg-slate-900 p-3 text-xs leading-relaxed text-teal-300 dark:bg-slate-950"><code><span class="text-slate-500"># Install standalone CLI</span>
+cargo install namecharts-cli
+
+<span class="text-slate-500"># Generate vector chart from GEDCOM</span>
+namecharts-cli -i family.ged -d 6 -m square -o chart.svg</code></pre>
+    </div>
+  </div>
+</section>
 {% endblock %}

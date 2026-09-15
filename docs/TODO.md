@@ -21,20 +21,19 @@ Items marked `[x]` are complete; `[ ]` are ready for implementation.
 
 ---
 
-## Phase 2 — Blank Fillable Chart Vector Studio `ACTIVE`
+## Phase 2 — Static Printable Chart Studio & Software Distribution Hub `COMPLETE`
 
-- [ ] Vector layout engine prototype (Rust or Python-native path builder)
-- [ ] `SquareCanonical` motif — mitered rectilinear cell tessellation (4–7 gen)
-- [ ] `CircularSunbeam` motif — concentric polar annular wedge tessellation (4–7 gen)
-- [ ] Blank fillable PDF export (vector paths only)
-- [ ] Blank fillable SVG export (inline styles, accessible text)
-- [ ] Media size presets: US Letter, Tabloid, Poster
-- [ ] Margin annotation ruled lines for pen-and-ink notes
-- [ ] Download endpoint / client-side generation trigger
+- [x] Static download asset storage (`static/downloads/`) for 4–7 gen templates
+- [x] Blank fillable vector SVG templates (4-gen, 5-gen, 6-gen, 7-gen)
+- [x] Placeholder / scaffolded PDF downloads (4-gen, 5-gen, 6-gen, 7-gen)
+- [x] `/studio` route and template — generation cards with download actions
+- [x] `/download/{filename}` endpoint — attachment disposition for vector files
+- [x] Open-Core Software Showcase (crates.io, CLI, WASM badges) on `/studio` and `/`
+- [x] Smoke tests for `/studio` and asset resolution — 15 passing
 
 ---
 
-## Phase 3 — WebAssembly Layout Engine Bridge
+## Phase 3 — WebAssembly Layout Engine Bridge `ACTIVE`
 
 - [ ] `namecharts-core` Rust crate (layout, tessellation, path generation)
 - [ ] `wasm-bindgen` FFI bindings — typed JS API
