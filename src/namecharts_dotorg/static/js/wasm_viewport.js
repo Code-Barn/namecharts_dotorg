@@ -37,6 +37,111 @@ function setStatus(text, tone) {
   statusEl.dataset.tone = tone;
 }
 
+/**
+ * Sanitize a `namecharts.federated_lineage.v1` IR payload: wipe names and
+ * vitals on living-projection nodes while preserving their slot structure so
+ * hollow "ancestry frontier" wireframe cells render in place.
+ */
+function sanitizeIR(ir) {
+  const livingSlots = [];
+  const wipe = (node) => {
+    if (!node) return node;
+    const copy = { ...node };
+    if (copy.living_projection) {
+      copy.name = '';
+      copy.birth_date = '';
+      copy.birth_place = '';
+      copy.death_date = '';
+      copy.death_place = '';
+      livingSlots.push(copy.slot);
+    }
+    return copy;
+  };
+  return {
+    root: wipe(ir.root),
+    ancestors: (ir.nodes || []).map(wipe),
+    livingSlots,
+  };
+}
+
+function wrapPerson(node) {
+  return {
+    id: node.node_id || node.id || '',
+    name: node.name || '',
+    generation: node.generation || 1,
+    slot: node.slot || '',
+    sex: node.sex || 'U',
+    birth_date: node.birth_date || '',
+    birth_place: node.birth_place || '',
+    death_date: node.death_date || '',
+    death_place: node.death_place || '',
+    is_collapsed: false,
+    collapsed_count: null,
+    has_children: false,
+  };
+}
+
+function applyLivingWireframe(livingSlots) {
+  if (!livingSlots || livingSlots.length === 0) return;
+  livingSlots.forEach((slot) => {
+    svgEl.querySelectorAll(`[data-slot="${CSS.escape(slot)}"]`).forEach((cell) => {
+      cell.classList.add('living-wireframe');
+      cell.setAttribute('data-living-project', 'true');
+    });
+  });
+}
+
+function injectSvg(svg, motif) {
+  viewport.innerHTML = svg;
+  svgEl = viewport.querySelector('svg');
+  svgEl.setAttribute('width', '100%');
+  svgEl.setAttribute('height', '100%');
+  svgEl.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+  svgEl.dataset.motif = motif;
+  svgEl.addEventListener('pointerdown', onPanStart);
+  viewport.style.cursor = 'grab';
+  fitToViewport();
+}
+
+/**
+ * Render a federated lineage IR payload. Living-projection nodes are wiped
+ * (client-side redaction) then re-styled as dashed ancestry-frontier cells.
+ */
+export async function renderFromIR(ir, motif = 'SquareCanonical') {
+  if (!wasmReady) {
+    await setupWasm();
+  }
+  const { root, ancestors, livingSlots } = sanitizeIR(ir);
+  const depth = Math.min(Math.max(Number(ir.depth) || 5, 4), 7);
+  const config = {
+    palette: 'default_teal',
+    center_diamond_color: '#FFFFFF',
+    font_family: 'sans-serif',
+    motif: motif === 'circular' ? 'CircularSunbeam' : motif,
+    render_mode: 'Interactive',
+    focal_weight: 1.25,
+  };
+
+  let svg = '';
+  try {
+    svg = render_chart_wasm(
+      depth,
+      JSON.stringify(wrapPerson(root)),
+      JSON.stringify(ancestors.filter((n) => Number(n.generation) > 1).map(wrapPerson)),
+      JSON.stringify(config)
+    );
+  } catch (err) {
+    setStatus('WASM: Render Error', 'red');
+    throw err;
+  }
+
+  state.motif = config.motif;
+  state.depth = depth;
+  injectSvg(svg, config.motif);
+  applyLivingWireframe(livingSlots);
+  setStatus('WASM: Loaded', 'teal');
+}
+
 function buildBlankIR(depth) {
   const blank = (id, generation, slot) => ({
     id,
@@ -227,7 +332,14 @@ async function boot() {
   try {
     wireControls();
     await setupWasm();
-    await renderChart();
+    if (window.__NAMECHARTS_IR__) {
+      await renderFromIR(
+        window.__NAMECHARTS_IR__,
+        window.__NAMECHARTS_MOTIF__ || 'SquareCanonical'
+      );
+    } else {
+      await renderChart();
+    }
   } catch (err) {
     console.error('WASM boot failed:', err);
     setStatus('WASM: Unavailable', 'red');

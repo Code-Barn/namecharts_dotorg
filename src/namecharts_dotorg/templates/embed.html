@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block title %}Web Embeds · namecharts.org{% endblock %}
+
+{% block content_class %}mx-auto w-full max-w-4xl flex-1 space-y-12 px-4 py-8 sm:px-6{% endblock %}
+
+{% block content %}
+<header class="space-y-3">
+  <h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Web Embeds</h1>
+  <p class="max-w-2xl text-slate-600 dark:text-slate-300">
+    Drop a privacy-guarded, interactive lineage canvas into any page with a
+    single tag. The
+    <code class="rounded bg-slate-100 px-1.5 py-0.5 text-sm font-semibold dark:bg-slate-800">&lt;namecharts-embed&gt;</code>
+    custom element handles WASM loading, layout, pan/zoom, and privacy
+    wireframing automatically.
+  </p>
+</header>
+
+<section class="space-y-6">
+  <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">Live Demo</h2>
+  <div class="relative overflow-hidden rounded-xl border border-canvas-border bg-canvas-paper shadow-sm dark:border-slate-700 dark:bg-slate-900">
+    <namecharts-embed
+      src="/static/fixtures/sample_historical.json"
+      motif="square"
+      depth="5"
+    ></namecharts-embed>
+  </div>
+</section>
+
+<section class="space-y-6">
+  <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">Option A — Web Component (Recommended)</h2>
+  <p class="text-slate-600 dark:text-slate-300">
+    Use this snippet if your site can load the JS bundle and fixture JSON from
+    a namecharts.org origin. Shadow DOM isolation prevents styling conflicts.
+  </p>
+  <pre class="overflow-x-auto rounded-xl border border-canvas-border bg-slate-50 p-4 text-sm leading-relaxed dark:border-slate-700 dark:bg-slate-800"><code class="text-slate-800 dark:text-slate-200">&lt;script type="module" src="https://namecharts.org/static/js/namecharts_embed.js"&gt;&lt;/script&gt;
+
+&lt;namecharts-embed
+  src="https://namecharts.org/static/fixtures/sample_historical.json"
+  motif="square"
+  depth="5"
+&gt;&lt;/namecharts-embed&gt;</code></pre>
+
+  <div class="space-y-2 rounded-xl border border-brand-teal-light bg-brand-teal-light/20 p-4 text-sm text-slate-700 dark:border-slate-700 dark:bg-slate-800/50 dark:text-slate-200">
+    <p><strong class="text-brand-teal-dark dark:text-teal-200">Listening for cell clicks:</strong>
+    the embed posts a <code>namecharts:cell:select</code> message on every
+    chart-cell click. Add this inside your page's JS:</p>
+    <pre class="mt-2 overflow-x-auto rounded-lg bg-white/60 p-3 text-xs dark:bg-slate-900/60"><code>window.addEventListener('message', (e) =&gt; {
+  if (e.data?.type === 'namecharts:cell:select') {
+    console.log('Selected:', e.data);
+    // { type, share_token, node_id, slot, depth, motif }
+  }
+});</code></pre>
+  </div>
+</section>
+
+<section class="space-y-6">
+  <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">Option B — Iframe Embed</h2>
+  <p class="text-slate-600 dark:text-slate-300">
+    For full sandbox isolation, embed the rendered viewer page directly in an
+    iframe. Useful for third-party CMS platforms that sanitize
+    <code>&lt;script&gt;</code> tags.
+  </p>
+  <pre class="overflow-x-auto rounded-xl border border-canvas-border bg-slate-50 p-4 text-sm leading-relaxed dark:border-slate-700 dark:bg-slate-800"><code class="text-slate-800 dark:text-slate-200">&lt;iframe
+  src="https://namecharts.org/view/demo_historical_kennedy_archive?motif=circular"
+  width="100%"
+  height="600"
+  style="border:none; border-radius:12px;"
+  title="Kennedy Family Historical Lineage Chart"
+  loading="lazy"
+&gt;&lt;/iframe&gt;</code></pre>
+  <p class="text-xs text-slate-500 dark:text-slate-400">
+    Query-parameter <code>?motif=circular</code> selects the CircularSunbeam
+    layout; omit for default SquareCanonical.
+  </p>
+  <div class="mt-3 space-y-2 rounded-xl border border-brand-teal-light bg-brand-teal-light/20 p-4 text-sm text-slate-700 dark:border-slate-700 dark:bg-slate-800/50 dark:text-slate-200">
+    <p><strong class="text-brand-teal-dark dark:text-teal-200">CSP allowances:</strong>
+    if your site ships a Content-Security-Policy, allowlist the fixture/wasm origins:</p>
+    <pre class="mt-2 overflow-x-auto rounded-lg bg-white/60 p-3 text-xs dark:bg-slate-900/60"><code>default-src 'self';
+script-src 'self' https://namecharts.org;
+frame-src https://namecharts.org;
+connect-src 'self' https://namecharts.org;
+img-src 'self' https://namecharts.org data:;</code></pre>
+  </div>
+</section>
+
+<section class="space-y-6">
+  <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">Privacy Guardrails</h2>
+  <ul class="list-disc pl-5 text-slate-600 dark:text-slate-300 space-y-1">
+    <li>Living-projection nodes are <strong>client-side redacted</strong>: names and vital dates/places are wiped before WASM render.</li>
+    <li>Redacted cells display as <strong>hollow dashed wireframes</strong> with a thin gold stroke — clearly distinguishable from populated cells.</li>
+    <li>No unredacted living-person data is ever returned from the WASM render pipeline.</li>
+    <li>The <code>namecharts:cell:select</code> message payload never includes redacted vital fields.</li>
+  </ul>
+</section>
+
+<script type="module" src="/static/js/namecharts_embed.js"></script>
+{% endblock %}

@@ -36,6 +36,25 @@
   #wasm-status[data-tone="red"] .status-dot {
     @apply bg-red-500;
   }
+
+  /* Living-project ancestry-frontier wireframes (shared viewer + embed) */
+  .living-wireframe polygon,
+  .living-wireframe rect,
+  .living-wireframe path,
+  .living-wireframe ellipse {
+    fill: none !important;
+    stroke: #d97706 !important;
+    stroke-width: 2.5 !important;
+    stroke-dasharray: 8 6 !important;
+    opacity: 0.8;
+  }
+  .living-wireframe text:not(.slot-moniker) {
+    display: none !important;
+  }
+  .living-wireframe .slot-moniker {
+    fill: #d97706 !important;
+    opacity: 0.9 !important;
+  }
 }
 
 /* Print optimization invariants */

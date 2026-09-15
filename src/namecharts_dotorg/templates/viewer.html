@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }} · {{ share_token }} · namecharts.org{% endblock %}
+
+{% block head_extra %}
+<meta name="description" content="Shared lineage tree — {{ tree_purpose }} — maintained by {{ researcher_alias }}.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }} · namecharts.org">
+<meta property="og:description" content="Explore {{ depth }}-generation historical lineage research on an interactive, privacy-guarded canvas.">
+<meta property="og:url" content="https://namecharts.org/view/{{ share_token }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ title }} · namecharts.org">
+<meta name="twitter:description" content="Explore {{ depth }}-generation historical lineage research on an interactive, privacy-guarded canvas.">
+{% endblock %}
+
+{% block content_class %}w-full flex-1 px-4 py-4 sm:px-6{% endblock %}
+
+{% block content %}
+<div class="relative h-[calc(100vh-10rem)] overflow-hidden rounded-xl border border-canvas-border bg-canvas-paper shadow-sm dark:border-slate-700 dark:bg-slate-900">
+  <div id="chart-viewport"
+       class="absolute inset-0 select-none touch-none"
+       role="img"
+       aria-label="Shared lineage chart canvas for {{ title }}"></div>
+
+  <!-- Floating attribution dock -->
+  <div class="absolute inset-x-0 bottom-4 flex justify-center px-4 no-print">
+    <div class="flex max-w-full flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-2xl border border-canvas-border bg-white/80 px-4 py-3 shadow-lg backdrop-blur dark:border-slate-700 dark:bg-slate-900/80">
+      <span class="max-w-56 truncate text-sm font-medium text-slate-700 dark:text-slate-200" title="{{ title }}">
+        {{ title }}
+      </span>
+
+      <span class="inline-flex rounded-full border border-brand-teal-light bg-brand-teal-light/40 px-3 py-0.5 text-xs font-medium text-brand-teal-dark dark:border-slate-700 dark:bg-slate-800 dark:text-teal-200">
+        {{ depth }} Generations · {% if motif == 'CircularSunbeam' %}Circle{% else %}Square{% endif %} Motif
+      </span>
+
+      <span class="inline-flex max-w-48 truncate text-xs text-slate-500 dark:text-slate-400" title="{{ researcher_alias }}">
+        by {{ researcher_alias }}
+      </span>
+
+      <span class="h-5 w-px bg-canvas-border dark:bg-slate-700"></span>
+
+      <div class="flex items-center gap-1">
+        <button type="button" id="zoom-in" class="banner-btn" title="Zoom in">+</button>
+        <button type="button" id="zoom-out" class="banner-btn" title="Zoom out">−</button>
+        <button type="button" id="zoom-center" class="banner-btn" title="Center view">⊙ Center</button>
+        <button type="button" id="zoom-reset" class="banner-btn" title="Reset view">⟲ Reset</button>
+      </div>
+
+      <span class="h-5 w-px bg-canvas-border dark:bg-slate-700"></span>
+
+      <span id="wasm-status" data-tone="amber">
+        <span class="status-dot"></span>
+        WASM: Loading…
+      </span>
+    </div>
+  </div>
+
+  <!-- Privacy guardrail note -->
+  <div class="absolute left-3 top-3 max-w-52 rounded-lg border border-brand-teal-light bg-white/80 px-3 py-2 text-xs leading-snug text-slate-600 shadow-sm backdrop-blur no-print dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-300">
+    <span class="font-semibold text-brand-teal-dark dark:text-teal-200">Privacy-Protected View</span>
+    <p>Living-individual projections render as hollow wireframes with vitals removed.</p>
+  </div>
+</div>
+
+<script>
+  window.__NAMECHARTS_IR__ = {{ ir | tojson }};
+  window.__NAMECHARTS_MOTIF__ = {{ motif | tojson }};
+</script>
+<script type="module" src="/static/js/wasm_viewport.js"></script>
+{% endblock %}

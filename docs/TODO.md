@@ -48,24 +48,28 @@ Items marked `[x]` are complete; `[ ]` are ready for implementation.
 
 ---
 
-## Phase 4 — Public Share Route & Embeddable Web Component `ACTIVE`
+## Phase 4 — Public Share Route & Embeddable Web Component `COMPLETE`
 
 ### 4a — Public Share Route (`/view/<token>`)
 
-- [ ] `/view/<share_token>` route — IR fetch, schema validation, sanitization
-- [ ] Living-individual redaction pipeline (`living_projection: true` → wireframe)
-- [ ] OG/Meta tag injection for social link previews
-- [ ] `404` generic error page for missing/invalid tokens
-- [ ] Read-only enforcement — no mutation endpoints
+- [x] `/view/<share_token>` route — IR fetch, schema validation, sanitization
+- [x] Living-individual redaction pipeline (`living_projection: true` → wireframe)
+- [x] OG/Meta tag injection for social link previews
+- [x] `404` generic error page for missing/invalid tokens
+- [x] Read-only enforcement — no mutation endpoints
 
 ### 4b — `<namecharts-embed>` Web Component
 
-- [ ] `<namecharts-embed>` custom element (Shadow DOM encapsulation)
-- [ ] Attribute API: `src`, `motif`, `depth`
-- [ ] Responsive auto-fit container sizing
-- [ ] `PostMessage` clickmap traversal protocol (`namecharts:cell:select`)
-- [ ] CSP enforcement (`frame-src`, `connect-src` → `namecharts.org`)
-- [ ] Self-loading WASM binary (fetched once, cached per session)
+- [x] `<namecharts-embed>` custom element (Shadow DOM encapsulation)
+- [x] Attribute API: `src`, `motif`, `depth`
+- [x] Responsive auto-fit container sizing
+- [x] `PostMessage` clickmap traversal protocol (`namecharts:cell:select`)
+- [x] CSP enforcement (`frame-src`, `connect-src` → `namecharts.org`)
+- [x] Self-loading WASM binary (fetched once, cached per session)
+
+- [x] `/embed` developer docs page with live demo + copy-paste snippets (web component & iframe)
+- [x] `namecharts.federated_lineage.v1` sample fixture (`sample_historical.json`, Kennedy archive)
+- [x] Smoke tests for viewer, embed, fixture, and redaction — 13 passing
 
 ---
 

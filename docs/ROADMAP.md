@@ -78,33 +78,35 @@ both motifs, and supports pan/zoom with no visible frame drops at 60 fps.
 
 ## Phase 4 — Public Share Route & Embeddable Web Component
 
-**Goal:** Token-addressable public chart viewing, living-individual redaction,
-and a reusable `<namecharts-embed>` web component for third-party pages.
+**Goal:** Deliver a token-addressable public chart viewer with
+privacy-guarded living-individual wireframing, and a zero-config web component
+for third-party embedding.
 
-### 4a — Public Share Route (`/view/<share_token>`)
+### 4a — Public Share Route (`/view/<token>`)
 
 | Deliverable | Status |
 | --- | --- |
-| `/view/<share_token>` route — IR fetch, schema validation, sanitization | Pending |
-| Living-individual redaction pipeline (`living_projection: true` → wireframe) | Pending |
-| OG/Meta tag injection (title, depth, motif) for social link previews | Pending |
-| `404` generic error page for missing/invalid tokens | Pending |
-| Read-only enforcement — no mutation endpoints exposed | Pending |
+| `/view/<share_token>` route — IR fetch, fixture map, inject to viewer | Done |
+| Living-individual redaction pipeline (`living_projection: true` → wireframe) | Done |
+| OG/Meta tag injection (title, depth, motif) for social link previews | Done |
+| `404` generic error page for missing/invalid tokens | Done |
+| Read-only enforcement — no mutation endpoints exposed | Done |
 
 ### 4b — `<namecharts-embed>` Web Component
 
 | Deliverable | Status |
 | --- | --- |
-| `<namecharts-embed>` custom element (Shadow DOM encapsulation) | Pending |
-| Attribute API: `src`, `motif`, `depth` | Pending |
-| Responsive auto-fit container sizing | Pending |
-| `PostMessage` clickmap traversal protocol (`namecharts:cell:select`) | Pending |
-| CSP enforcement — `frame-src` and `connect-src` restricted to `namecharts.org` | Pending |
-| Self-loading WASM binary (fetched once per session, cached in browser) | Pending |
+| `<namecharts-embed>` custom element (Shadow DOM encapsulation) | Done |
+| Attribute API: `src`, `motif`, `depth` | Done |
+| Responsive auto-fit container sizing | Done |
+| `PostMessage` clickmap traversal protocol (`namecharts:cell:select`) | Done |
+| CSP enforcement — `frame-src` and `connect-src` restricted to `namecharts.org` | Done |
+| Self-loading WASM binary (fetched once per session, cached in browser) | Done |
 
 **Exit criteria:** A `<namecharts-embed>` tag with a valid `src` renders a
 fully interactive lineage chart in an iframe or host page; cell selection
-dispatches a `PostMessage` to the parent frame.
+dispatches a `PostMessage` to the parent frame. Living-projection nodes
+render as dashed gold wireframes with all vital data redacted.
 
 ---
 
