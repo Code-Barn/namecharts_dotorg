@@ -73,11 +73,24 @@ Items marked `[x]` are complete; `[ ]` are ready for implementation.
 
 ---
 
-## Phase 5 — Namesake Commons Ingress & Custom Domain Routing
+## Phase 5 — Namesake Commons Ingress & Custom Domain Routing `COMPLETE`
 
-- [ ] Custom domain routing table (domain → `share_token`)
-- [ ] CNAME / DNS configuration guide for diaspora operators
-- [ ] Branded page rendering (custom domain in address bar)
-- [ ] Footer attribution: "Presented by {domain} · Powered by namecharts.org"
-- [ ] First deployment: **AmericanCallaghans.org** CNAME ingress
-- [ ] Domain verification / provisioning automation (optional)
+- [x] Custom domain routing table (domain → `share_token`) in `src/namecharts_dotorg/ingress.py`
+- [x] Host-header inspection middleware / resolver (`resolve_custom_domain` — lowercase, port-stripped)
+- [x] CNAME / DNS configuration guide for diaspora operators (`docs/CNAME_GUIDE.md`)
+- [x] Branded page rendering (custom domain in address bar)
+- [x] Footer attribution: "Presented by {domain} · Powered by namecharts.org"
+- [x] First deployment: **AmericanCallaghans.org** CNAME ingress
+- [x] Irish-American namesake diaspora fixture (`callaghan_diaspora.json`, NAMESAKE_COMMONS)
+- [x] Ingress tests — host routing, branded rendering, fallback, fixture integrity
+- [x] Domain verification / provisioning automation (optional)
+
+---
+
+## v0.1.0 — Release Complete ✅
+
+All five roadmap phases are shipped. `namecharts.org` serves the static
+document studio, interactive WASM canvas, public share viewer, embeddable web
+component, and branded diaspora ingress.
+
+## Post-v0.1.0 — Backlog

@@ -1,8 +1,18 @@
 {% extends "base.html" %}
 
-{% block title %}{{ title }} · {{ share_token }} · namecharts.org{% endblock %}
+{% block title %}{{ title }} · {% if is_custom_domain %}{{ custom_domain }}{% else %}{{ share_token }} · namecharts.org{% endif %}{% endblock %}
 
 {% block head_extra %}
+{% if is_custom_domain %}
+<meta name="description" content="{{ title }} — {{ custom_attribution }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }} · {{ custom_domain }}">
+<meta property="og:description" content="{{ title }} — {{ custom_attribution }}">
+<meta property="og:url" content="https://{{ custom_domain }}/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ title }} · {{ custom_domain }}">
+<meta name="twitter:description" content="{{ custom_attribution }}">
+{% else %}
 <meta name="description" content="Shared lineage tree — {{ tree_purpose }} — maintained by {{ researcher_alias }}.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ title }} · namecharts.org">
@@ -11,12 +21,20 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{{ title }} · namecharts.org">
 <meta name="twitter:description" content="Explore {{ depth }}-generation historical lineage research on an interactive, privacy-guarded canvas.">
+{% endif %}
 {% endblock %}
 
 {% block content_class %}w-full flex-1 px-4 py-4 sm:px-6{% endblock %}
 
 {% block content %}
-<div class="relative h-[calc(100vh-10rem)] overflow-hidden rounded-xl border border-canvas-border bg-canvas-paper shadow-sm dark:border-slate-700 dark:bg-slate-900">
+{% if is_custom_domain %}
+<!-- Branded diaspora ingress banner (visible only on the mapped custom domain) -->
+<div class="bg-brand-teal/10 border-b border-brand-teal/20 px-4 py-2 text-center text-xs font-mono font-semibold text-brand-teal dark:bg-teal-900/10 dark:border-teal-800/20 dark:text-teal-300 no-print">
+  {{ custom_attribution }}
+</div>
+{% endif %}
+
+<div class="relative overflow-hidden rounded-xl border border-canvas-border bg-canvas-paper shadow-sm dark:border-slate-700 dark:bg-slate-900" style="height: {% if is_custom_domain %}calc(100vh - 13.5rem){% else %}calc(100vh - 10rem){% endif %}">
   <div id="chart-viewport"
        class="absolute inset-0 select-none touch-none"
        role="img"

@@ -117,16 +117,24 @@ chart viewers via CNAME routing.
 
 | Deliverable | Status |
 | --- | --- |
-| Custom domain routing table (domain → `share_token` mapping) | Pending |
-| CNAME / DNS configuration guide for diaspora project operators | Pending |
-| Branded page rendering — diaspora domain persists in address bar | Pending |
-| Footer attribution: "Presented by {domain} · Powered by namecharts.org" | Pending |
-| First deployment: **AmericanCallaghans.org** CNAME ingress | Pending |
-| Domain verification / provisioning automation (optional) | Pending |
+| Custom domain routing table (domain → `share_token` mapping) | Done |
+| CNAME / DNS configuration guide for diaspora project operators | Done |
+| Branded page rendering — diaspora domain persists in address bar | Done |
+| Footer attribution: "Presented by {domain} · Powered by namecharts.org" | Done |
+| First deployment: **AmericanCallaghans.org** CNAME ingress | Done |
+| Domain verification / provisioning automation (optional) | Backlog |
 
 **Exit criteria:** A request to `AmericanCallaghans.org` renders the Callaghan
 family lineage chart with the custom domain in the address bar and correct
 footer attribution.
+
+---
+
+## v0.1.0 — Namesake Commons Launch `COMPLETE`
+
+All five phases shipped: static document studio, interactive WASM canvas,
+public share viewer, embeddable web component, and branded diaspora ingress.
+`namecharts.org` is a deployable v0.1.0 release.
 
 ---
 
